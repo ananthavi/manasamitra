@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-05-21T12:47:53.197Z",
+  "sourceAttribution": {
+    "name": "Mānasollāsa — Sanskrit edition, Śrī Dakṣiṇāmūrti Maṭha, Vārāṇasī",
+    "url": "https://archive.org/details/manasollasasanskritdakshinamurtimath",
+    "note": "Sanskrit text of Sureśvarācārya's Mānasollāsa-vārttika, together with the Mānasollāsa-vardhinī ṭīkā of Mahāmahopādhyāya Ananta-Kṛṣṇa Śāstrī, is taken from the edition published by Śrī Dakṣiṇāmūrti Maṭha, Vārāṇasī (Saṁvat 2064 / 2008 CE), edited by Dr. Sacchidānanda Miśra. The mūla — the Dakṣiṇāmūrti-stotra of Ādi Śaṅkarācārya — and Sureśvara's vārttika are in the public domain. English and Malayalam translations in this reader are an in-house draft prepared in the traditional commentarial style and await reviewer sign-off."
+  },
+  "texts": [
+    {
+      "slug": "manasollasa",
+      "titleSa": "मानसोल्लासवार्तिकम्",
+      "titleIast": "Mānasollāsa-vārttikam",
+      "titleEn": "Manasollasa Varttika",
+      "group": "stotra-varttika",
+      "sourceUrl": "https://archive.org/details/manasollasasanskritdakshinamurtimath",
+      "counts": {
+        "chapters": 11,
+        "mantras": 371,
+        "intros": 48,
+        "words": 44583
+      },
+      "dataPath": "/data/bhashya/manasollasa.json",
+      "sizeBytes": 46952
+    }
+  ]
+}

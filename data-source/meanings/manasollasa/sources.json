@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "id": "draft-en",
+      "citation": "In-house English rendering in the traditional commentarial style — draft awaiting reviewer sign-off.",
+      "license": "ai-draft",
+      "publishedAt": "2026-05-20T00:00:00.000Z"
+    },
+    {
+      "id": "draft-ml",
+      "citation": "In-house Malayalam rendering in the traditional commentarial style — draft awaiting reviewer sign-off.",
+      "license": "ai-draft",
+      "publishedAt": "2026-05-20T00:00:00.000Z"
+    }
+  ]
+}

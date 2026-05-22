@@ -1,0 +1,2223 @@
+{
+  "slug": "manasollasa",
+  "titleSa": "मानसोल्लासवार्तिकम्",
+  "titleIast": "Mānasollāsa-vārttikam",
+  "titleEn": "Manasollasa Varttika",
+  "group": "stotra-varttika",
+  "sourceUrl": "https://archive.org/details/manasollasasanskritdakshinamurtimath",
+  "fetchedAt": "2026-05-21T00:00:00.000Z",
+  "counts": {
+    "chapters": 11,
+    "mantras": 371,
+    "intros": 48,
+    "words": 44583
+  },
+  "chunked": true,
+  "chapters": [
+    {
+      "id": "MS_C00",
+      "ordinal": 0,
+      "kind": "bhumika",
+      "titleSa": "भूमिका",
+      "units": [
+        {
+          "id": "MS_C00_P01",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C00_P02",
+          "kind": "intro",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C00_P03",
+          "kind": "intro",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C00_P04",
+          "kind": "intro",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C00_P05",
+          "kind": "intro",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C00_P06",
+          "kind": "intro",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C00_P07",
+          "kind": "intro",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C00_P08",
+          "kind": "intro",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C00_P09",
+          "kind": "intro",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C00_P10",
+          "kind": "intro",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C00_P11",
+          "kind": "intro",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C00_P12",
+          "kind": "intro",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C00_P13",
+          "kind": "intro",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C00_P14",
+          "kind": "intro",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C00_P15",
+          "kind": "intro",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C00_P16",
+          "kind": "intro",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C00_P17",
+          "kind": "intro",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C00_P18",
+          "kind": "intro",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C00_P19",
+          "kind": "intro",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C00_P20",
+          "kind": "intro",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C00_P21",
+          "kind": "intro",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C00_P22",
+          "kind": "intro",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C00_P23",
+          "kind": "intro",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C00_P24",
+          "kind": "intro",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C00_P25",
+          "kind": "intro",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C00_P26",
+          "kind": "intro",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C00_P27",
+          "kind": "intro",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C00_P28",
+          "kind": "intro",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C00_P29",
+          "kind": "intro",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C00_P30",
+          "kind": "intro",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C00_P31",
+          "kind": "intro",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C00_P32",
+          "kind": "intro",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C00_P33",
+          "kind": "intro",
+          "ordinal": 33
+        },
+        {
+          "id": "MS_C00_P34",
+          "kind": "intro",
+          "ordinal": 34
+        },
+        {
+          "id": "MS_C00_P35",
+          "kind": "intro",
+          "ordinal": 35
+        },
+        {
+          "id": "MS_C00_P36",
+          "kind": "intro",
+          "ordinal": 36
+        },
+        {
+          "id": "MS_C00_P37",
+          "kind": "intro",
+          "ordinal": 37
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C00.json",
+      "chunkSize": 59596
+    },
+    {
+      "id": "MS_C01",
+      "ordinal": 1,
+      "kind": "ullasa",
+      "titleSa": "प्रथमोल्लासः",
+      "units": [
+        {
+          "id": "MS_C01_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C01_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C01_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C01_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C01_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C01_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C01_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C01_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C01_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C01_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C01_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C01_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C01_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C01_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C01_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C01_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C01_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C01_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C01_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C01_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C01_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C01_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C01_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C01_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C01_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C01_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C01_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C01_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C01_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C01_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C01_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C01_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C01.json",
+      "chunkSize": 108569
+    },
+    {
+      "id": "MS_C02",
+      "ordinal": 2,
+      "kind": "ullasa",
+      "titleSa": "द्वितीयोल्लासः",
+      "units": [
+        {
+          "id": "MS_C02_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C02_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C02_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C02_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C02_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C02_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C02_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C02_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C02_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C02_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C02_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C02_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C02_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C02_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C02_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C02_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C02_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C02_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C02_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C02_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C02_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C02_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C02_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C02_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C02_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C02_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C02_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C02_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C02_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C02_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C02_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C02_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C02_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C02_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        },
+        {
+          "id": "MS_C02_V34",
+          "kind": "varttika",
+          "ordinal": 34
+        },
+        {
+          "id": "MS_C02_V35",
+          "kind": "varttika",
+          "ordinal": 35
+        },
+        {
+          "id": "MS_C02_V36",
+          "kind": "varttika",
+          "ordinal": 36
+        },
+        {
+          "id": "MS_C02_V37",
+          "kind": "varttika",
+          "ordinal": 37
+        },
+        {
+          "id": "MS_C02_V38",
+          "kind": "varttika",
+          "ordinal": 38
+        },
+        {
+          "id": "MS_C02_V39",
+          "kind": "varttika",
+          "ordinal": 39
+        },
+        {
+          "id": "MS_C02_V40",
+          "kind": "varttika",
+          "ordinal": 40
+        },
+        {
+          "id": "MS_C02_V41",
+          "kind": "varttika",
+          "ordinal": 41
+        },
+        {
+          "id": "MS_C02_V42",
+          "kind": "varttika",
+          "ordinal": 42
+        },
+        {
+          "id": "MS_C02_V43",
+          "kind": "varttika",
+          "ordinal": 43
+        },
+        {
+          "id": "MS_C02_V44",
+          "kind": "varttika",
+          "ordinal": 44
+        },
+        {
+          "id": "MS_C02_V45",
+          "kind": "varttika",
+          "ordinal": 45
+        },
+        {
+          "id": "MS_C02_V46",
+          "kind": "varttika",
+          "ordinal": 46
+        },
+        {
+          "id": "MS_C02_V47",
+          "kind": "varttika",
+          "ordinal": 47
+        },
+        {
+          "id": "MS_C02_V48",
+          "kind": "varttika",
+          "ordinal": 48
+        },
+        {
+          "id": "MS_C02_V49",
+          "kind": "varttika",
+          "ordinal": 49
+        },
+        {
+          "id": "MS_C02_V50",
+          "kind": "varttika",
+          "ordinal": 50
+        },
+        {
+          "id": "MS_C02_V51",
+          "kind": "varttika",
+          "ordinal": 51
+        },
+        {
+          "id": "MS_C02_V52",
+          "kind": "varttika",
+          "ordinal": 52
+        },
+        {
+          "id": "MS_C02_V53",
+          "kind": "varttika",
+          "ordinal": 53
+        },
+        {
+          "id": "MS_C02_V54",
+          "kind": "varttika",
+          "ordinal": 54
+        },
+        {
+          "id": "MS_C02_V55",
+          "kind": "varttika",
+          "ordinal": 55
+        },
+        {
+          "id": "MS_C02_V56",
+          "kind": "varttika",
+          "ordinal": 56
+        },
+        {
+          "id": "MS_C02_V57",
+          "kind": "varttika",
+          "ordinal": 57
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C02.json",
+      "chunkSize": 142580
+    },
+    {
+      "id": "MS_C03",
+      "ordinal": 3,
+      "kind": "ullasa",
+      "titleSa": "तृतीयोल्लासः",
+      "units": [
+        {
+          "id": "MS_C03_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C03_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C03_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C03_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C03_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C03_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C03_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C03_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C03_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C03_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C03_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C03_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C03_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C03_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C03_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C03_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C03_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C03_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C03_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C03_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C03_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C03_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C03_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C03_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C03_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C03_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C03_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C03_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C03_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C03_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C03_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C03_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C03_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C03_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        },
+        {
+          "id": "MS_C03_V34",
+          "kind": "varttika",
+          "ordinal": 34
+        },
+        {
+          "id": "MS_C03_V35",
+          "kind": "varttika",
+          "ordinal": 35
+        },
+        {
+          "id": "MS_C03_V36",
+          "kind": "varttika",
+          "ordinal": 36
+        },
+        {
+          "id": "MS_C03_V37",
+          "kind": "varttika",
+          "ordinal": 37
+        },
+        {
+          "id": "MS_C03_V38",
+          "kind": "varttika",
+          "ordinal": 38
+        },
+        {
+          "id": "MS_C03_V39",
+          "kind": "varttika",
+          "ordinal": 39
+        },
+        {
+          "id": "MS_C03_V40",
+          "kind": "varttika",
+          "ordinal": 40
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C03.json",
+      "chunkSize": 168678
+    },
+    {
+      "id": "MS_C04",
+      "ordinal": 4,
+      "kind": "ullasa",
+      "titleSa": "चतुर्थोल्लासः",
+      "units": [
+        {
+          "id": "MS_C04_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C04_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C04_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C04_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C04_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C04_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C04_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C04_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C04_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C04_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C04_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C04_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C04_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C04_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C04_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C04_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C04_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C04_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C04_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C04_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C04_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C04_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C04_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C04_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C04_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C04_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C04_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C04_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C04_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C04_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C04_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C04_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C04_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C04_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        },
+        {
+          "id": "MS_C04_V34",
+          "kind": "varttika",
+          "ordinal": 34
+        },
+        {
+          "id": "MS_C04_V35",
+          "kind": "varttika",
+          "ordinal": 35
+        },
+        {
+          "id": "MS_C04_V36",
+          "kind": "varttika",
+          "ordinal": 36
+        },
+        {
+          "id": "MS_C04_V37",
+          "kind": "varttika",
+          "ordinal": 37
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C04.json",
+      "chunkSize": 115982
+    },
+    {
+      "id": "MS_C05",
+      "ordinal": 5,
+      "kind": "ullasa",
+      "titleSa": "पञ्चमोल्लासः",
+      "units": [
+        {
+          "id": "MS_C05_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C05_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C05_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C05_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C05_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C05_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C05_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C05_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C05_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C05_V_STOTRA",
+          "kind": "varttika",
+          "ordinal": 0
+        },
+        {
+          "id": "MS_C05_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C05_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C05_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C05_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C05_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C05_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C05_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C05_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C05_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C05_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C05_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C05_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C05_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C05_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C05_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C05_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C05_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C05_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C05_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C05_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C05_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C05_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C05_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C05_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C05_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        },
+        {
+          "id": "MS_C05_V34",
+          "kind": "varttika",
+          "ordinal": 34
+        },
+        {
+          "id": "MS_C05_V35",
+          "kind": "varttika",
+          "ordinal": 35
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C05.json",
+      "chunkSize": 131566
+    },
+    {
+      "id": "MS_C06",
+      "ordinal": 6,
+      "kind": "ullasa",
+      "titleSa": "षष्ठोल्लासः",
+      "units": [
+        {
+          "id": "MS_C06_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C06_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C06_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C06_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C06_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C06_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C06_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C06_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C06_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C06_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C06_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C06_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C06_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C06_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C06_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C06_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C06_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C06_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C06_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C06_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C06_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C06_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C06_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C06_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C06_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C06_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C06_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C06_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C06_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C06_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C06_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C06_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C06_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C06_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C06.json",
+      "chunkSize": 127148
+    },
+    {
+      "id": "MS_C07",
+      "ordinal": 7,
+      "kind": "ullasa",
+      "titleSa": "सप्तमोल्लासः",
+      "units": [
+        {
+          "id": "MS_C07_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C07_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C07_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C07_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C07_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C07_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C07_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C07_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C07_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C07_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C07_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C07_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C07_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C07_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C07_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C07_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C07_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C07_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C07_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C07_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C07_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C07_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C07_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C07_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C07_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C07_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C07_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C07_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C07_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C07_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C07_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C07_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C07_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C07_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C07.json",
+      "chunkSize": 107457
+    },
+    {
+      "id": "MS_C08",
+      "ordinal": 8,
+      "kind": "ullasa",
+      "titleSa": "अष्टमोल्लासः",
+      "units": [
+        {
+          "id": "MS_C08_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C08_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C08_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C08_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C08_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C08_STOTRA8",
+          "kind": "stotra",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C08_V05",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C08_V06",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C08_V07",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C08_V08",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C08_V09",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C08_V10",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C08_V11",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C08_V12",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C08_V13",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C08_V14",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C08_V15",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C08_V16",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C08_V17",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C08_V18",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C08_V19",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C08_V20",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C08_V21",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C08_V22",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C08_V23",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C08_V24",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C08_V25",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C08_V26",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C08_V27",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C08_V28",
+          "kind": "varttika",
+          "ordinal": 29
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C08.json",
+      "chunkSize": 98541
+    },
+    {
+      "id": "MS_C09",
+      "ordinal": 9,
+      "kind": "ullasa",
+      "titleSa": "नवमोल्लासः",
+      "units": [
+        {
+          "id": "MS_C09_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C09_V01",
+          "kind": "varttika",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C09_V02",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C09_V03",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C09_V04",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C09_V05",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C09_V06",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C09_V07",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C09_V08",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C09_V09",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C09_V10",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C09_V11",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C09_V12",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C09_V13",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C09_V14",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C09_V15",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C09_V16",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C09_V17",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C09_V18",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C09_V19",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C09_V20",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C09_V21",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C09_V22",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C09_V23",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C09_V24",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C09_V25",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C09_V26",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C09_V27",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C09_V28",
+          "kind": "varttika",
+          "ordinal": 28
+        },
+        {
+          "id": "MS_C09_V29",
+          "kind": "varttika",
+          "ordinal": 29
+        },
+        {
+          "id": "MS_C09_V30",
+          "kind": "varttika",
+          "ordinal": 30
+        },
+        {
+          "id": "MS_C09_V31",
+          "kind": "varttika",
+          "ordinal": 31
+        },
+        {
+          "id": "MS_C09_V32",
+          "kind": "varttika",
+          "ordinal": 32
+        },
+        {
+          "id": "MS_C09_V33",
+          "kind": "varttika",
+          "ordinal": 33
+        },
+        {
+          "id": "MS_C09_V34",
+          "kind": "varttika",
+          "ordinal": 34
+        },
+        {
+          "id": "MS_C09_V35",
+          "kind": "varttika",
+          "ordinal": 35
+        },
+        {
+          "id": "MS_C09_V36",
+          "kind": "varttika",
+          "ordinal": 36
+        },
+        {
+          "id": "MS_C09_V37",
+          "kind": "varttika",
+          "ordinal": 37
+        },
+        {
+          "id": "MS_C09_V38",
+          "kind": "varttika",
+          "ordinal": 38
+        },
+        {
+          "id": "MS_C09_V39",
+          "kind": "varttika",
+          "ordinal": 39
+        },
+        {
+          "id": "MS_C09_V40",
+          "kind": "varttika",
+          "ordinal": 40
+        },
+        {
+          "id": "MS_C09_V41",
+          "kind": "varttika",
+          "ordinal": 41
+        },
+        {
+          "id": "MS_C09_V42",
+          "kind": "varttika",
+          "ordinal": 42
+        },
+        {
+          "id": "MS_C09_V43",
+          "kind": "varttika",
+          "ordinal": 43
+        },
+        {
+          "id": "MS_C09_V44",
+          "kind": "varttika",
+          "ordinal": 44
+        },
+        {
+          "id": "MS_C09_V45",
+          "kind": "varttika",
+          "ordinal": 45
+        },
+        {
+          "id": "MS_C09_V46",
+          "kind": "varttika",
+          "ordinal": 46
+        },
+        {
+          "id": "MS_C09_V47",
+          "kind": "varttika",
+          "ordinal": 47
+        },
+        {
+          "id": "MS_C09_V48",
+          "kind": "varttika",
+          "ordinal": 48
+        },
+        {
+          "id": "MS_C09_V49",
+          "kind": "varttika",
+          "ordinal": 49
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C09.json",
+      "chunkSize": 115821
+    },
+    {
+      "id": "MS_C10",
+      "ordinal": 10,
+      "kind": "ullasa",
+      "titleSa": "दशमोल्लासः",
+      "units": [
+        {
+          "id": "MS_C10_INTRO1",
+          "kind": "intro",
+          "ordinal": 1
+        },
+        {
+          "id": "MS_C10_V01",
+          "kind": "varttika",
+          "ordinal": 2
+        },
+        {
+          "id": "MS_C10_STOTRA10",
+          "kind": "varttika",
+          "ordinal": 3
+        },
+        {
+          "id": "MS_C10_V02",
+          "kind": "varttika",
+          "ordinal": 4
+        },
+        {
+          "id": "MS_C10_V03",
+          "kind": "varttika",
+          "ordinal": 5
+        },
+        {
+          "id": "MS_C10_V04",
+          "kind": "varttika",
+          "ordinal": 6
+        },
+        {
+          "id": "MS_C10_V05",
+          "kind": "varttika",
+          "ordinal": 7
+        },
+        {
+          "id": "MS_C10_V06",
+          "kind": "varttika",
+          "ordinal": 8
+        },
+        {
+          "id": "MS_C10_V07",
+          "kind": "varttika",
+          "ordinal": 9
+        },
+        {
+          "id": "MS_C10_V08",
+          "kind": "varttika",
+          "ordinal": 10
+        },
+        {
+          "id": "MS_C10_V09",
+          "kind": "varttika",
+          "ordinal": 11
+        },
+        {
+          "id": "MS_C10_V10",
+          "kind": "varttika",
+          "ordinal": 12
+        },
+        {
+          "id": "MS_C10_V11",
+          "kind": "varttika",
+          "ordinal": 13
+        },
+        {
+          "id": "MS_C10_V12",
+          "kind": "varttika",
+          "ordinal": 14
+        },
+        {
+          "id": "MS_C10_V13",
+          "kind": "varttika",
+          "ordinal": 15
+        },
+        {
+          "id": "MS_C10_V14",
+          "kind": "varttika",
+          "ordinal": 16
+        },
+        {
+          "id": "MS_C10_V15",
+          "kind": "varttika",
+          "ordinal": 17
+        },
+        {
+          "id": "MS_C10_V16",
+          "kind": "varttika",
+          "ordinal": 18
+        },
+        {
+          "id": "MS_C10_V17",
+          "kind": "varttika",
+          "ordinal": 19
+        },
+        {
+          "id": "MS_C10_V18",
+          "kind": "varttika",
+          "ordinal": 20
+        },
+        {
+          "id": "MS_C10_V19",
+          "kind": "varttika",
+          "ordinal": 21
+        },
+        {
+          "id": "MS_C10_V20",
+          "kind": "varttika",
+          "ordinal": 22
+        },
+        {
+          "id": "MS_C10_V21",
+          "kind": "varttika",
+          "ordinal": 23
+        },
+        {
+          "id": "MS_C10_V22",
+          "kind": "varttika",
+          "ordinal": 24
+        },
+        {
+          "id": "MS_C10_V23",
+          "kind": "varttika",
+          "ordinal": 25
+        },
+        {
+          "id": "MS_C10_V24",
+          "kind": "varttika",
+          "ordinal": 26
+        },
+        {
+          "id": "MS_C10_V25",
+          "kind": "varttika",
+          "ordinal": 27
+        },
+        {
+          "id": "MS_C10_OUTRO1",
+          "kind": "intro",
+          "ordinal": 28
+        }
+      ],
+      "chunkPath": "/data/bhashya/manasollasa/MS_C10.json",
+      "chunkSize": 89335
+    }
+  ]
+}

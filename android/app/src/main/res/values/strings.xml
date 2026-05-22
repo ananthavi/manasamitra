@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Manasollāsa</string>
+    <string name="title_activity_main">Manasollāsa</string>
+    <string name="package_name">in.urvipatra.manasollasa</string>
+    <string name="custom_url_scheme">in.urvipatra.manasollasa</string>
+</resources>
