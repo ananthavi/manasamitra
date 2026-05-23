@@ -5,12 +5,14 @@ import { ReaderPage } from './pages/ReaderPage';
 import { SearchPage } from './pages/SearchPage';
 import { BookmarksPage } from './pages/BookmarksPage';
 import { AboutPage } from './pages/AboutPage';
+import { IntroPage } from './pages/IntroPage';
 
 export default function App(): JSX.Element {
   return (
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<LibraryPage />} />
+        <Route path="/intro" element={<IntroPage />} />
         <Route path="/search" element={<SearchPage />} />
         <Route path="/bookmarks" element={<BookmarksPage />} />
         <Route path="/about" element={<AboutPage />} />

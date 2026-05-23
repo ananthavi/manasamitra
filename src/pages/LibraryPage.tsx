@@ -8,13 +8,12 @@ import { usePrefs } from '@/state/store';
 import { transliterate } from '@/lib/transliterate';
 import { describeUnit, describeUnitFallback } from '@/lib/reference';
 import type { BhashyaManifest } from '@/types';
-import { asset } from '@/lib/asset';
 
 /**
- * Home screen. Three sections:
- *   1. Continue reading (if the user has positions saved)
- *   2. Upanishad bhashyas (11 texts)
- *   3. Gita + Brahma-sutra bhashyas
+ * Home screen. Sections:
+ *   1. Mānasollāsa hero (title + lineage)
+ *   2. Continue reading (if the user has positions saved)
+ *   3. Text catalogue (currently a single entry: the Mānasollāsa-vārttika)
  */
 export function LibraryPage(): JSX.Element {
   const prefs = usePrefs();
@@ -60,54 +59,33 @@ export function LibraryPage(): JSX.Element {
 
   return (
     <div className="space-y-8 py-2">
-      <section className="text-center pt-2 pb-4">
-        <div className="flex items-end justify-center gap-3 sm:gap-6 mb-3">
-          <img
-            src={asset('images/advaita/shankara.png')}
-            alt="Adi Shankaracharya"
-            className="h-24 sm:h-32 w-auto opacity-95 drop-shadow-sm"
-            loading="eager"
-          />
-          <div className="pb-2">
-            <div className="script-devanagari text-xs sm:text-sm opacity-80 mantra-emphasis">
-              श्रीमच्छङ्करभगवत्पूज्यपादविरचितानि
-            </div>
-            <h1 className="mt-1 text-2xl sm:text-3xl font-semibold tracking-tight">
-              <span className="script-devanagari mantra-emphasis">प्रस्थानत्रयीभाष्याणि</span>
-            </h1>
-            <div className="iast-text opacity-70 text-xs sm:text-sm mt-0.5">
-              Prasthāna-trayī-bhāṣyāṇi
-            </div>
-          </div>
-          <img
-            src={asset('images/advaita/sharada.png')}
-            alt="Sri Sharada"
-            className="h-24 sm:h-32 w-auto opacity-95 drop-shadow-sm"
-            loading="eager"
-          />
+      <section className="text-center pt-4 pb-6">
+        <div className="text-3xl sm:text-4xl leading-none opacity-90 mb-3">ॐ</div>
+        <div className="script-devanagari text-xs sm:text-sm opacity-80 mantra-emphasis">
+          श्रीसुरेश्वराचार्यविरचितम्
         </div>
-        <p className="mt-2 opacity-80 text-sm sm:text-base px-3">
-          Adi Shankaracharya's thirteen commentaries on the Upaniṣads, the Bhagavad Gītā, and the
-          Brahmasūtras — fully offline, in thirteen scripts.
+        <h1 className="mt-1 text-2xl sm:text-3xl font-semibold tracking-tight">
+          <span className="script-devanagari mantra-emphasis">मानसोल्लासवार्तिकम्</span>
+        </h1>
+        <div className="iast-text opacity-70 text-xs sm:text-sm mt-1">
+          Mānasollāsa-vārttikam
+        </div>
+        <p className="mt-3 opacity-80 text-sm sm:text-base px-3 leading-relaxed">
+          Sureśvarācārya's <em>vārttika</em> in verse on Ādi Śaṅkarācārya's{' '}
+          <em>Dakṣiṇāmūrti-stotra</em>, with the{' '}
+          <em>Mānasollāsa-vardhinī</em> ṭīkā of Ananta-Kṛṣṇa Śāstrī and
+          bilingual English + Malayalam renderings — fully offline, in
+          thirteen scripts.
         </p>
-        <div className="mt-3 inline-flex items-center gap-2 text-xs opacity-80 surface rounded-full px-3 py-1">
-          <img
-            src={asset('images/advaita/logo-circle.png')}
-            alt=""
-            aria-hidden
-            className="h-5 w-5"
-          />
-          <span>
-            Inspired by and based on{' '}
-            <a
-              href="https://advaitasharada.sringeri.net/"
-              target="_blank"
-              rel="noreferrer"
-              className="underline"
-            >
-              Advaita Sharada
-            </a>
-            , Dakṣiṇāmnāya Śrī Śāradā Pīṭham, Śṛṅgerī
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs">
+          <Link
+            to="/intro"
+            className="surface rounded-full px-3 py-1.5 hover:bg-[color:var(--surface-2)] transition-colors"
+          >
+            Read the introduction →
+          </Link>
+          <span className="opacity-70 px-2 py-1.5">
+            Source: Śrī Dakṣiṇāmūrti Maṭha, Vārāṇasī (2008)
           </span>
         </div>
       </section>
@@ -218,6 +196,6 @@ function groupEntries(
 function groupTitle(g: CatalogEntry['group']): string {
   switch (g) {
     case 'stotra-varttika':
-      return 'Dakṣiṇāmūrti-stotra & Mānasollāsa-vārttika';
+      return 'The text';
   }
 }

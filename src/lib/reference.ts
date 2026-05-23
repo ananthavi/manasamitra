@@ -19,9 +19,9 @@ import type { BhashyaManifest, ChapterStub } from '@/types';
 
 /**
  * Map a chapter `kind` (from the source's `type` attribute) to a
- * Sanskrit label. The Sringeri source uses several spelling variants
- * (paada / pada, anuvaaka / anuvaka, brahmanam / brahmana) — we
- * accept all of them.
+ * Sanskrit label. Different source editions use several spelling
+ * variants (paada / pada, anuvaaka / anuvaka, brahmanam / brahmana) —
+ * we accept all of them.
  */
 const CHAPTER_KIND_LABEL: Record<string, string> = {
   adhyaya: 'अध्याय',

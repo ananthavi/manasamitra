@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { rerankSenses } from '@/lib/tradition-rerank';
 
-describe('rerankSenses (advaita-sringeri prior)', () => {
+describe('rerankSenses (advaita-vedanta prior)', () => {
   it('promotes the absolute / non-dual sense for ब्रह्म', () => {
     const senses = [
       'sacred utterance, prayer; the Veda',

@@ -1,4 +1,5 @@
 import clsx from 'clsx';
+import { Link } from 'react-router-dom';
 import type { BhashyaManifest, ChapterStub } from '@/types';
 
 interface Props {
@@ -59,19 +60,42 @@ export function TocDrawer({ manifest, open, onClose, onJump, activeUnitId }: Pro
                 </div>
               )}
               <ul className="space-y-0.5">
-                {g.chapters.map((ch) => (
+                {g.chapters.map((ch) => {
+                  const isBhumika = ch.kind === 'bhumika';
+                  return (
                   <li key={ch.id}>
-                    <div className="px-2 py-1 text-xs uppercase opacity-70 tracking-wider">
-                      {ch.titleSa ? (
-                        <span className="script-devanagari normal-case">{ch.titleSa}</span>
-                      ) : (
-                        <>Section {ch.ordinal}</>
+                    <div className="px-2 py-1 text-xs uppercase opacity-70 tracking-wider flex items-baseline justify-between gap-2">
+                      <span>
+                        {ch.titleSa ? (
+                          <span className="script-devanagari normal-case">{ch.titleSa}</span>
+                        ) : (
+                          <>Section {ch.ordinal}</>
+                        )}
+                        {isBhumika && (
+                          <span className="ml-2 opacity-70 normal-case tracking-normal">
+                            · {ch.units.length} paragraphs
+                          </span>
+                        )}
+                      </span>
+                      {isBhumika && (
+                        <Link
+                          to="/intro"
+                          onClick={onClose}
+                          className="underline text-[10px] normal-case tracking-normal opacity-80 hover:opacity-100"
+                        >
+                          thematic index →
+                        </Link>
                       )}
                     </div>
                     <ul className="grid grid-cols-6 gap-1 px-2">
                       {ch.units.map((u) => {
                         const active = u.id === activeUnitId;
-                        if (u.kind === 'intro') {
+                        // Special case: a non-bhumika chapter's intro
+                        // unit is a brief preface; render it as a
+                        // full-width "— intro —" pill. In a bhumika
+                        // chapter, every unit IS an intro paragraph,
+                        // so we render ordinal numbers in the grid.
+                        if (u.kind === 'intro' && !isBhumika) {
                           return (
                             <li key={u.id} className="col-span-6">
                               <button
@@ -107,7 +131,8 @@ export function TocDrawer({ manifest, open, onClose, onJump, activeUnitId }: Pro
                       })}
                     </ul>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </div>
           ))}

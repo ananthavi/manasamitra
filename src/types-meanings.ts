@@ -19,7 +19,7 @@
 export type MeaningLanguage = 'en' | 'ml';
 
 export interface MeaningSource {
-  /** Stable short id, e.g. "gambhirananda", "sastri-pd", "sringeri-ml". */
+  /** Stable short id, e.g. "draft-en", "draft-ml", "gambhirananda", "sastri-pd". */
   id: string;
   /** Translator + book name as it should appear on screen. */
   citation: string;

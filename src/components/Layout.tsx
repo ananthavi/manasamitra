@@ -41,19 +41,10 @@ export function Layout(): JSX.Element {
             <span className="sm:hidden text-xl leading-none">ॐ</span>
             <span className="hidden sm:inline iast-text">Manasollāsa</span>
           </Link>
-          <span
-            aria-hidden
-            className="mx-1 opacity-50 hidden md:inline"
-            style={{ color: 'var(--muted)' }}
-          >
-            ·
-          </span>
-          <span className="text-xs opacity-70 hidden md:inline iast-text">
-            Śaṅkara-bhāṣya
-          </span>
           <div className="grow" />
           <nav className="flex items-center gap-0.5 text-sm">
             <NavTab to="/" label="Library" mobileLabel="Home" />
+            <NavTab to="/intro" label="Intro" mobileLabel="Intro" />
             <NavTab to="/search" label="Search" mobileLabel="Find" />
             <NavTab to="/bookmarks" label="Bookmarks" mobileLabel="Saved" />
             <NavTab to="/about" label="About" mobileLabel="Info" />
@@ -68,19 +59,16 @@ export function Layout(): JSX.Element {
       </main>
       {!isReader && (
         <footer
-          className="py-6 text-xs text-center opacity-70 px-4"
+          className="py-6 text-xs text-center opacity-70 px-4 space-y-1"
           style={{ color: 'var(--muted)' }}
         >
-          Inspired by and based on{' '}
-          <a
-            href="https://advaitasharada.sringeri.net/"
-            target="_blank"
-            rel="noreferrer"
-            className="underline"
-          >
-            Advaita Sharada
-          </a>
-          , Dakṣiṇāmnāya Śrī Śāradā Pīṭham, Śṛṅgerī.
+          <div className="iast-text">
+            Manasollāsa · Sureśvarācārya's vārttika on the
+            Dakṣiṇāmūrti-stotra of Ādi Śaṅkarācārya
+          </div>
+          <div className="opacity-80">
+            Source edition: Śrī Dakṣiṇāmūrti Maṭha, Vārāṇasī (2008)
+          </div>
         </footer>
       )}
     </div>

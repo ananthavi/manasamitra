@@ -14,7 +14,7 @@
  *
  * Usage:
  *   fetch(asset('data/index.json'))
- *   <img src={asset('images/advaita/logo-circle.png')} />
+ *   <img src={asset('icons/icon-512.png')} />
  */
 export function asset(p: string): string {
   const base = import.meta.env.BASE_URL || '/';

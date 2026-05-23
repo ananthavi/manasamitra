@@ -3,27 +3,25 @@
  *
  * For ambiguous polysemous head-words, the dictionary's natural sense
  * order (alphabetical, or chronological by attestation) often surfaces
- * a peripheral meaning above the one the bhāṣya is invoking. The
+ * a peripheral meaning above the one the commentary is invoking. The
  * tradition prior is a hand-curated list of "what this term means in
  * THIS commentarial tradition" — ordered keywords / phrases that, when
  * any of them appear in a candidate sense, push that sense up.
  *
- * Per docs/context-meaning-plan.md §4.4 (the *Prakaraṇa + Samākhyā*
- * pramāṇas in the Mīmāṁsā stack), this is the cheapest single-feature
- * win for our current corpus: every text we bundle is from the
- * Advaita-Sringeri lineage, so the same prior applies to all 13.
+ * The current bundle is Advaita-Vedānta — the Mānasollāsa-vārttika of
+ * Sureśvarācārya on the Dakṣiṇāmūrti-stotra of Ādi Śaṅkarācārya —
+ * so the same prior applies throughout.
  *
  * When we expand to a different lineage (Vaiṣṇava, Smārta-non-Advaita,
  * etc.) a new tag will be added to `traditionFor()` and a separate
  * priors map keyed by tag.
  *
  * Reviewer-sign-off note: this table is a starter — entries should be
- * audited by a Vedānta-Advaita reviewer per the validation regime in
- * docs/authoritative-validation-plan.md §3.2 before being treated as
+ * audited by a Vedānta-Advaita reviewer before being treated as
  * authoritative for sense-ranking.
  */
 
-export type TraditionTag = 'advaita-sringeri';
+export type TraditionTag = 'advaita-vedanta';
 
 export interface SensePrior {
   /** Devanāgarī or IAST head-word. We match on the Devanāgarī key. */
@@ -37,7 +35,7 @@ export interface SensePrior {
   preferred: string[];
 }
 
-const ADVAITA_SRINGERI: SensePrior[] = [
+const ADVAITA_VEDANTA: SensePrior[] = [
   {
     head: 'ब्रह्म',
     preferred: [
@@ -167,20 +165,20 @@ const ADVAITA_SRINGERI: SensePrior[] = [
 ];
 
 const TRADITION_PRIORS: Record<TraditionTag, SensePrior[]> = {
-  'advaita-sringeri': ADVAITA_SRINGERI,
+  'advaita-vedanta': ADVAITA_VEDANTA,
 };
 
 /**
  * Map a text-slug to its commentarial tradition. Every text in the
- * current bundle is Advaita-Sringeri (Śaṅkara's bhāṣyas, Sringeri
- * editions). Future texts can override here.
+ * current bundle belongs to the Advaita-Vedānta lineage. Future texts
+ * from other lineages can override here.
  */
 export function traditionFor(_textSlug: string | null | undefined): TraditionTag {
-  return 'advaita-sringeri';
+  return 'advaita-vedanta';
 }
 
 const PRIOR_INDEX: Record<TraditionTag, Map<string, SensePrior>> = {
-  'advaita-sringeri': new Map(ADVAITA_SRINGERI.map((e) => [e.head, e])),
+  'advaita-vedanta': new Map(ADVAITA_VEDANTA.map((e) => [e.head, e])),
 };
 
 export function priorFor(tradition: TraditionTag, head: string): SensePrior | undefined {
@@ -188,7 +186,7 @@ export function priorFor(tradition: TraditionTag, head: string): SensePrior | un
 }
 
 export const PRIOR_COUNT: Record<TraditionTag, number> = {
-  'advaita-sringeri': ADVAITA_SRINGERI.length,
+  'advaita-vedanta': ADVAITA_VEDANTA.length,
 };
 
 export { TRADITION_PRIORS };

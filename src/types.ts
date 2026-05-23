@@ -97,7 +97,7 @@ export interface BhashyaText {
   titleEn: string;
   /** Short family label shown in the library. */
   group: 'stotra-varttika';
-  /** Original URL on advaitasharada.sringeri.net (devanagari view). */
+  /** Original source URL for this text (devanāgarī view). */
   sourceUrl: string;
   /** ISO timestamp at which the content was scraped. */
   fetchedAt: string;

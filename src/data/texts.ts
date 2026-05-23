@@ -3,10 +3,10 @@ import type { BhashyaText } from '@/types';
 /**
  * Catalog of texts hosted in this reader.
  *
- * The framework was originally built for Śaṅkarācārya's thirteen
- * prasthāna-trayī bhāṣyas; this branch repurposes the same UI, search,
- * dictionary and meanings pipeline for Sureśvarācārya's *Mānasollāsa*,
- * a vārttika in verse on Śrī Ādi Śaṅkara's *Dakṣiṇāmūrti-stotra*.
+ * The current corpus is Sureśvarācārya's *Mānasollāsa-vārttika*, a
+ * vārttika in verse on Śrī Ādi Śaṅkarācārya's *Dakṣiṇāmūrti-stotra*,
+ * together with the *Mānasollāsa-vardhinī* ṭīkā of Mahāmahopādhyāya
+ * Ananta-Kṛṣṇa Śāstrī, and bilingual English + Malayalam renderings.
  */
 export const BHASHYA_CATALOG: Array<
   Pick<BhashyaText, 'slug' | 'sourceCode' | 'titleSa' | 'titleIast' | 'titleEn' | 'group'>

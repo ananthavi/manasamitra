@@ -333,7 +333,7 @@ function HitRow({
                 {i === 0 && promoted && rs.matched && (
                   <span
                     className="ml-1.5 chip text-[10px]"
-                    title="Surfaced first by the Advaita-Sringeri tradition prior. See docs/context-meaning-plan.md §4.4."
+                    title="Surfaced first by the Advaita-Vedānta tradition prior."
                   >
                     advaita
                   </span>

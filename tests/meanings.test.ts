@@ -12,8 +12,8 @@ const fixture = {
       isPrimary: true,
     },
     {
-      id: 'sringeri-ml',
-      citation: 'Śrī Śāradā Pīṭham, Sringeri — Malayalam edition.',
+      id: 'draft-ml',
+      citation: 'Manasollāsa — in-house Malayalam draft.',
       license: 'permission',
     },
   ],
@@ -29,7 +29,7 @@ const fixture = {
         {
           language: 'ml',
           text: 'ഈ ലോകത്തിലെ സകലതും ഈശ്വരനാൽ ആവൃതമാണ്…',
-          sourceId: 'sringeri-ml',
+          sourceId: 'draft-ml',
         },
       ],
     },

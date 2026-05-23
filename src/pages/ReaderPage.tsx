@@ -597,9 +597,9 @@ export function ReaderPage(): JSX.Element {
         })}
 
         <div className="mt-24 text-xs text-center opacity-70 py-6">
-          Source:{' '}
+          Source edition:{' '}
           <a href={manifest.sourceUrl} target="_blank" rel="noreferrer" className="underline">
-            advaitasharada.sringeri.net
+            Śrī Dakṣiṇāmūrti Maṭha, Vārāṇasī (archive.org)
           </a>
         </div>
       </div>
